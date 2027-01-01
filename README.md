@@ -16,6 +16,14 @@ I build robots and embedded devices, and I'm now adding AI agents to that toolbo
 | [PCB designs](https://github.com/awsalgharaibeh/altium-pcb-designs) | Altium: Arduino Mega shield and IR sensor board |
 | [Albayraq agent](https://github.com/awsalgharaibeh/albayraq-agent) | AI agent that quotes robotics builds (team project) |
 
+## 💼 Experience
+- **Robotics Technical Trainer**, Eureka Tech Academy and student groups: hands-on workshops in robotics, 3D printing and technology for children and students
+- **3D Printing Workshop Instructor**: designed the training slides and delivered 2 workshops on FDM principles, printer mechanics, slicing settings, bed leveling and troubleshooting
+- **Treasurer**, IEEE RAS BAU Student Chapter: budget planning and component sourcing for competition teams
+
+## 🏭 Design and fabrication
+SolidWorks 3D modeling (CSWA) · FDM 3D printing and slicing · PCB design in Altium
+
 ## 🏆 Highlights
 - 🥇 **Sentry**, assistive device: 1st place, hearing category, ZINC hackathon
 - 🥉 **Line follower**: 3rd place, ELCOMHU competition
@@ -35,12 +43,10 @@ I build robots and embedded devices, and I'm now adding AI agents to that toolbo
 - Altium Designer course, IEEE RAS
 
 ## 🛠️ Toolbox
-`ESP32` `Arduino` `PID control` `PLC` `Altium Designer` `SOLIDWORKS` `3D printing` `Webots` `BMS`
+`ESP32` `Arduino` `PID control` `C++` `Python (basic)` `PLC` `Altium Designer` `SOLIDWORKS` `3D printing` `Webots` `BMS`
 
 ## 🌱 Community
 - Chair of **Athar**, a student engineering team, where I also explained PLC and co-explained the electrical machines lab
-- Financial and logistics officer for IEEE Day with IEEE BAU
-- Gave two 3D printing workshops (Spectrum team and IEEE RAS BAU)
 - Volunteered an AI and robotics workshop for children aged 10 to 12
 
 ## 📫 Contact
