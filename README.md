@@ -1,10 +1,10 @@
-![Aws Gharaibeh, Mechatronics Engineer](assets/banner.svg)
+![Aws Gharaibeh, Mechatronics Engineering Student](assets/banner.svg)
 
 # Hi, I'm Aws Gharaibeh 👋
 
-**Mechatronics Engineer** · Embedded Systems · Robotics · Automation · Amman, Jordan
+**Mechatronics Engineering Student (4th year)** · Automation · Robotics · CAD/CAM · Amman, Jordan
 
-I build robots and embedded devices, and I'm now adding AI agents to that toolbox.
+I'm interested in automation, robotics and CAD/CAM: designing parts, making them, and getting machines to move. I'm also adding AI agents to that toolbox.
 
 ## 📂 Featured projects
 | Project | What it is |
@@ -21,8 +21,11 @@ I build robots and embedded devices, and I'm now adding AI agents to that toolbo
 - **3D Printing Workshop Instructor**: designed the training slides and delivered 2 workshops on FDM principles, printer mechanics, slicing settings, bed leveling and troubleshooting
 - **Treasurer**, IEEE RAS BAU Student Chapter: budget planning and component sourcing for competition teams
 
-## 🏭 Design and fabrication
-SolidWorks 3D modeling (CSWA) · FDM 3D printing and slicing · PCB design in Altium
+## 🏭 CAD, CAM and fabrication
+- **CNC machines**: hands-on work
+- **3D printing (FDM)**: printing, slicing, troubleshooting and teaching courses on it
+- **Printer modification**: modified my own Ender 2 Pro
+- **CAD**: SolidWorks 3D modeling (CSWA) and PCB design in Altium
 
 ## 🏆 Highlights
 - 🥇 **Sentry**, assistive device: 1st place, hearing category, ZINC hackathon
@@ -37,13 +40,13 @@ SolidWorks 3D modeling (CSWA) · FDM 3D printing and slicing · PCB design in Al
 - **People counter**: Arduino Uno and HC-SR04, with a 3D printed sensor case
 
 ## 🎓 Education and training
-- Mechatronics Engineering, Al-Balqa Applied University
+- B.Sc. Mechatronics Engineering, Al-Balqa Applied University (4th year)
 - **CSWA**, SOLIDWORKS Design Associate (Dec 2026)
 - **Building Management Systems**, 24 hours, Prime Academy (Dec 2025)
 - Altium Designer course, IEEE RAS
 
 ## 🛠️ Toolbox
-`ESP32` `Arduino` `PID control` `C++` `Python (basic)` `PLC` `Altium Designer` `SOLIDWORKS` `3D printing` `Webots` `BMS`
+`SOLIDWORKS` `CNC` `3D printing` `PLC` `BMS` `PID control` `Webots` `Arduino` `ESP32` `Altium Designer` `C++` `Python (basic)`
 
 ## 🌱 Community
 - Chair of **Athar**, a student engineering team, where I also explained PLC and co-explained the electrical machines lab
