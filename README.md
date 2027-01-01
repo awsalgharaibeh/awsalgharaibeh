@@ -18,7 +18,7 @@ What I enjoy most is the whole path from a sketch to a working machine: designin
 
 I'm heading deeper into **automation, robotics and manufacturing**, and adding AI agents to my toolbox.
 
-- 💼 Coach at **The Base**
+- 💼 **3D printing coach** at The Base, teaching children 3D design and printing
 - 🔎 **Open to internships and jobs** in automation, robotics, CAD/CAM and manufacturing
 - 🈶 Learning **Chinese** (beginner)
 
@@ -132,7 +132,7 @@ I'm heading deeper into **automation, robotics and manufacturing**, and adding A
 <summary><b>💼 Experience</b></summary>
 <br>
 
-- **Coach**, The Base (current)
+- **3D Printing Coach**, The Base (since Nov 2026): 3D design, and teaching children to use 3D printers
 - **Robotics Technical Trainer**, Eureka Tech Academy and student groups: hands-on workshops in robotics, 3D printing and technology for children and students
 - **3D Printing Workshop Instructor**: designed the training slides and delivered 2 workshops on FDM principles, printer mechanics, slicing settings, bed leveling and troubleshooting
 - **Robotics student**, Eureka Tech Academy (from 2017): where I started, with many beginner projects
