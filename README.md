@@ -18,9 +18,9 @@ What I enjoy most is the whole path from a sketch to a working machine: designin
 
 I'm heading deeper into **automation, robotics and manufacturing**, and adding AI agents to my toolbox.
 
-- 💼 Currently training in AI engineering at **The Base**
+- 💼 Coach at **The Base**
 - 🔎 **Open to internships and jobs** in automation, robotics, CAD/CAM and manufacturing
-- 🈶 Learning **Chinese**
+- 🈶 Learning **Chinese** (beginner)
 
 ![Highlights](assets/stats.svg)
 
@@ -132,7 +132,7 @@ I'm heading deeper into **automation, robotics and manufacturing**, and adding A
 <summary><b>💼 Experience</b></summary>
 <br>
 
-- **AI Engineering Trainee**, The Base (since Nov 2026): LLM applications and AI agents
+- **Coach**, The Base (current)
 - **Robotics Technical Trainer**, Eureka Tech Academy and student groups: hands-on workshops in robotics, 3D printing and technology for children and students
 - **3D Printing Workshop Instructor**: designed the training slides and delivered 2 workshops on FDM principles, printer mechanics, slicing settings, bed leveling and troubleshooting
 - **Robotics student**, Eureka Tech Academy (from 2017): where I started, with many beginner projects
