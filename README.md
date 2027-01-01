@@ -24,7 +24,7 @@ I'm interested in automation, robotics and CAD/CAM: designing parts, making them
 ## 🏭 CAD, CAM and fabrication
 - **CNC machines**: hands-on work
 - **3D printing (FDM)**: printing, slicing, troubleshooting and teaching courses on it
-- **Printer modification**: modified my own Ender 2 Pro
+- **Ender 2 Pro upgrades**: converted it from indirect (Bowden) to **direct drive**, added the original Creality **auto bed leveling** sensor and modified the **firmware**
 - **CAD**: SolidWorks 3D modeling (CSWA) and PCB design in Altium
 
 ## 🏆 Highlights
