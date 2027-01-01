@@ -1,40 +1,127 @@
 ![Aws Gharaibeh, Mechatronics Engineering Student](assets/banner-animated.svg)
 
+<p align="center">
+<a href="#projects"><img src="https://img.shields.io/badge/Projects-1b4965?style=for-the-badge" alt="Projects"></a>
+<a href="#journey"><img src="https://img.shields.io/badge/Journey-1b4965?style=for-the-badge" alt="Journey"></a>
+<a href="#cad"><img src="https://img.shields.io/badge/CAD-1b4965?style=for-the-badge" alt="CAD"></a>
+<a href="https://www.linkedin.com/in/aws-gharaibeh-ba1755332/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" alt="LinkedIn"></a>
+<a href="mailto:awsalgharaibeh@gmail.com"><img src="https://img.shields.io/badge/Email-c0392b?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="tel:+962795977852"><img src="https://img.shields.io/badge/%2B962_79_597_7852-2e7d5b?style=for-the-badge" alt="%2B962 79 597 7852"></a>
+</p>
+
+### Hi, I'm Aws 👋
+
+I'm a fourth-year **mechatronics** student who likes taking a product from an idea to a working machine. I've been doing **robotics since 2017**: I started as a student at Eureka Tech Academy and later came back to teach there.
+
+My interest is **manufacturing end to end**: mechanical and electrical design, fabrication, automation and robotics. I'm adding AI agents to that toolbox.
+
 ![Highlights](assets/stats.svg)
 
-I've been doing **robotics since 2017**: I started as a student at Eureka Tech Academy, built many small projects along the way, and later came back to teach there.
+<a id="how"></a>
+<img src="assets/h-how.svg" alt="How I build" width="100%">
 
-I'm interested in **manufacturing end to end**: mechanical design, electrical design, fabrication, automation and robotics. I want to take a product from an idea to a working machine, and I'm also adding AI agents to that toolbox.
+![Idea, CAD, make, assemble, electronics, control](assets/pipeline.svg)
 
-**[LinkedIn](https://www.linkedin.com/in/aws-gharaibeh-ba1755332/)** · **[Email](mailto:awsalgharaibeh@gmail.com)** · **[+962 79 597 7852](tel:+962795977852)**
+![Skills: design, fabricate, control, software](assets/skills.svg)
 
-## 🔧 Things I've built and done
+<a id="projects"></a>
+<img src="assets/h-projects.svg" alt="Robot and hardware projects" width="100%">
+
 <table>
-<tr><td width="33%" valign="top"><a href="https://github.com/awsalgharaibeh/sentry-assistive-device"><img src="assets/sentry.jpg" alt="Sentry"></a><br><b><a href="https://github.com/awsalgharaibeh/sentry-assistive-device">Sentry</a></b><br>🥇 Assistive wrist device (team)</td><td width="33%" valign="top"><a href="https://github.com/awsalgharaibeh/line-follower-robot"><img src="assets/linefollower.jpg" alt="Line follower"></a><br><b><a href="https://github.com/awsalgharaibeh/line-follower-robot">Line follower</a></b><br>🥉 ESP32 and PID (team)</td><td width="33%" valign="top"><a href="https://github.com/awsalgharaibeh/albayraq-agent"><img src="assets/albayraq.jpg" alt="Albayraq agent"></a><br><b><a href="https://github.com/awsalgharaibeh/albayraq-agent">Albayraq agent</a></b><br>AI quotes for robot builds (team)</td></tr>
-<tr><td width="33%" valign="top"><img src="assets/workshop.jpg" alt="3D printing workshops"><br><b>3D printing workshops</b><br>Designed the slides and taught them</td><td width="33%" valign="top"><a href="https://github.com/awsalgharaibeh/3d-printer-upgrades"><img src="assets/printer.jpg" alt="Printer upgrades"></a><br><b><a href="https://github.com/awsalgharaibeh/3d-printer-upgrades">Printer upgrades</a></b><br>Ender 2 Pro direct drive, Ender 3 V2 auto leveling</td><td width="33%" valign="top"><img src="assets/arm.jpg" alt="3D printed robotic arm"><br><b>Robotic arm</b><br>I 3D printed it; firefighter competition (team)</td></tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/awsalgharaibeh/robot-hand"><img src="assets/card-hand.jpg" alt="🖐️ Tendon-driven robot hand"></a>
+<h3><a href="https://github.com/awsalgharaibeh/robot-hand">🖐️ Tendon-driven robot hand</a></h3>
+<p>I designed, printed and ran a five-finger hand. The repo has a CAD redesign made afterwards, STL files and code.</p>
+<p><code>SolidWorks</code> <code>3D printing</code> <code>Servos</code> <code>Arduino</code></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/awsalgharaibeh/firefighter-robot"><img src="assets/card-fire.jpg" alt="🚒 Firefighter competition robot"></a>
+<h3><a href="https://github.com/awsalgharaibeh/firefighter-robot">🚒 Firefighter competition robot</a></h3>
+<p>Six-wheel rocker-bogie rover carrying a robot arm that I 3D printed. Team project.</p>
+<p><code>Rocker-bogie</code> <code>Robot arm</code> <code>Competition</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/awsalgharaibeh/sentry-assistive-device"><img src="assets/card-sentry.jpg" alt="🥇 Sentry"></a>
+<h3><a href="https://github.com/awsalgharaibeh/sentry-assistive-device">🥇 Sentry</a></h3>
+<p>Wrist device that turns sounds into alerts. 1st place, hearing category, ZINC hackathon. Team project.</p>
+<p><code>Assistive tech</code> <code>Wearable</code> <code>1st place</code></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/awsalgharaibeh/line-follower-robot"><img src="assets/card-line.jpg" alt="🥉 Line follower"></a>
+<h3><a href="https://github.com/awsalgharaibeh/line-follower-robot">🥉 Line follower</a></h3>
+<p>3rd place at ELCOMHU. I tuned the PID and designed our practice track. Team project.</p>
+<p><code>ESP32</code> <code>PID</code> <code>3rd place</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/awsalgharaibeh/maze-solver-robot"><img src="assets/card-maze.jpg" alt="🧭 Maze solver"></a>
+<h3><a href="https://github.com/awsalgharaibeh/maze-solver-robot">🧭 Maze solver</a></h3>
+<p>Right-hand-rule robot with IR sensors, on Al-Mamlaka TV. Team project.</p>
+<p><code>Arduino</code> <code>Algorithms</code></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/awsalgharaibeh/esp32-robot-cars"><img src="assets/card-esp.svg" alt="🚗 ESP32 robot cars"></a>
+<h3><a href="https://github.com/awsalgharaibeh/esp32-robot-cars">🚗 ESP32 robot cars</a></h3>
+<p>Drive a car from a phone over Wi-Fi, or from a second ESP32 over ESP-NOW.</p>
+<p><code>ESP32</code> <code>ESP-NOW</code> <code>Blynk</code></p>
+</td>
+</tr>
 </table>
 
-More: [Maze solver](https://github.com/awsalgharaibeh/maze-solver-robot) · [ESP32 robot cars](https://github.com/awsalgharaibeh/esp32-robot-cars) · [PCB designs](https://github.com/awsalgharaibeh/altium-pcb-designs)
+<img src="assets/h-software.svg" alt="AI, PCB and more" width="100%">
 
-## 🧰 More from my workshop
 <table>
-<tr><td width="50%" valign="top"><img src="assets/hand-printed.jpg" alt="Robot hand: my design"><br><b>Robot hand: my design</b><br>I designed and 3D printed it</td><td width="50%" valign="top"><img src="assets/hand.jpg" alt="Robot hand: working"><br><b>Robot hand: working</b><br>Tendon-driven fingers with micro servos</td></tr>
-<tr><td width="50%" valign="top"><img src="assets/rover.jpg" alt="Rocker-bogie rover"><br><b>Rocker-bogie rover</b><br>Six-wheel suspension for uneven ground</td><td width="50%" valign="top"><img src="assets/laser.jpg" alt="Laser cutting"><br><b>Laser cutting</b><br>Cutting parts with interlocking tabs</td></tr>
-<tr><td width="50%" valign="top"><img src="assets/maze-tv.jpg" alt="Maze solver competition"><br><b>Maze solver competition</b><br>Team entry; Al-Mamlaka TV coverage, second edition</td></tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/awsalgharaibeh/albayraq-agent"><img src="assets/card-albayraq.jpg" alt="🤖 Albayraq agent"></a>
+<h3><a href="https://github.com/awsalgharaibeh/albayraq-agent">🤖 Albayraq agent</a></h3>
+<p>AI agent that turns a robot request into parts, prices, wiring, code and a 3D design. Team project.</p>
+<p><code>AI agent</code> <code>TypeScript</code> <code>Live demo</code></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/awsalgharaibeh/altium-pcb-designs"><img src="assets/card-pcb.jpg" alt="🔌 PCB designs"></a>
+<h3><a href="https://github.com/awsalgharaibeh/altium-pcb-designs">🔌 PCB designs</a></h3>
+<p>IR sensor board and an Arduino Mega Pro shield, with parts lists.</p>
+<p><code>Altium</code> <code>PCB</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/awsalgharaibeh/3d-printer-upgrades"><img src="assets/card-printer.jpg" alt="🖨️ Printer upgrades"></a>
+<h3><a href="https://github.com/awsalgharaibeh/3d-printer-upgrades">🖨️ Printer upgrades</a></h3>
+<p>Ender 2 Pro converted to direct drive for TPU, Ender 3 V2 with auto bed leveling.</p>
+<p><code>FDM</code> <code>Firmware</code> <code>TPU</code></p>
+</td>
+<td width="50%" valign="top">
+<img src="assets/workshop.jpg" alt="3D printing workshops">
+<h3>🎤 3D printing workshops</h3>
+<p>I designed the slides and delivered 2 workshops on FDM printing, slicing, leveling and troubleshooting.</p>
+<p><code>Teaching</code> <code>3D printing</code></p>
+</td>
+</tr>
 </table>
 
-## 📐 CAD and 3D printing
+<a id="journey"></a>
+<img src="assets/h-journey.svg" alt="The journey" width="100%">
+
+![Journey from 2017 to the CSWA](assets/journey.svg)
+
+<a id="cad"></a>
+<img src="assets/h-cad.svg" alt="CAD and 3D printing" width="100%">
+
 <table>
 <tr><td width="50%" valign="top"><img src="assets/cad-drive.jpg" alt="Drive assembly"><br><b>Drive assembly</b><br>SolidWorks assembly: motors, mounts and wheels</td><td width="50%" valign="top"><img src="assets/cad-robot.jpg" alt="Robot layout"><br><b>Robot layout</b><br>Chassis with motors, driver and ESP32 placed in CAD</td></tr>
 <tr><td width="50%" valign="top"><img src="assets/cad-chassis.jpg" alt="Chassis plate"><br><b>Chassis plate</b><br>Flat part with its mounting holes</td><td width="50%" valign="top"><img src="assets/print-supports.jpg" alt="Printing with tree supports"><br><b>Printing with tree supports</b><br>Supporting overhangs with less material</td></tr>
 <tr><td width="50%" valign="top"><img src="assets/practice-part-1.jpg" alt="SolidWorks practice part"><br><b>SolidWorks practice part</b><br>Modeled while preparing for the CSWA</td><td width="50%" valign="top"><img src="assets/practice-part-2.jpg" alt="SolidWorks practice part"><br><b>SolidWorks practice part</b><br>Extrudes, cuts, patterns and fillets</td></tr>
 </table>
 
-## 🛠️ Toolbox
-![SOLIDWORKS](https://img.shields.io/badge/SOLIDWORKS-c0392b?style=for-the-badge) ![CNC](https://img.shields.io/badge/CNC-1b4965?style=for-the-badge) ![3D printing](https://img.shields.io/badge/3D_printing-1b4965?style=for-the-badge) ![Carpentry](https://img.shields.io/badge/Carpentry-8d6e63?style=for-the-badge) ![PLC](https://img.shields.io/badge/PLC-2e7d5b?style=for-the-badge) ![BMS](https://img.shields.io/badge/BMS-2e7d5b?style=for-the-badge) ![PID control](https://img.shields.io/badge/PID_control-2e7d5b?style=for-the-badge) ![Altium](https://img.shields.io/badge/Altium-6a4c93?style=for-the-badge) ![Arduino](https://img.shields.io/badge/Arduino-00979d?style=for-the-badge) ![ESP32](https://img.shields.io/badge/ESP32-444444?style=for-the-badge) ![C++](https://img.shields.io/badge/C%2B%2B-00599c?style=for-the-badge) ![Python basic](https://img.shields.io/badge/Python_basic-3776ab?style=for-the-badge)
+<img src="assets/h-more.svg" alt="Experience, education, community" width="100%">
 
-## 📖 Open a section
-<details open>
+<details>
 <summary><b>💼 Experience</b></summary>
 <br>
 
@@ -98,3 +185,8 @@ All competitions below were **team entries**.
 - Volunteered an AI and robotics workshop for children aged 10 to 12
 
 </details>
+
+---
+
+<p align="center"><b>Let's build something: automation, robotics, CAD/CAM and manufacturing.</b><br>
+<a href="mailto:awsalgharaibeh@gmail.com">awsalgharaibeh@gmail.com</a></p>
