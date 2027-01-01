@@ -4,6 +4,7 @@
 <a href="#projects"><img src="https://img.shields.io/badge/Projects-1b4965?style=for-the-badge" alt="Projects"></a>
 <a href="#journey"><img src="https://img.shields.io/badge/Journey-1b4965?style=for-the-badge" alt="Journey"></a>
 <a href="#cad"><img src="https://img.shields.io/badge/CAD-1b4965?style=for-the-badge" alt="CAD"></a>
+<a href="assets/Aws-Gharaibeh-CV.pdf"><img src="https://img.shields.io/badge/Download_CV-d68910?style=for-the-badge" alt="Download CV"></a>
 <a href="https://www.linkedin.com/in/aws-gharaibeh-ba1755332/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" alt="LinkedIn"></a>
 <a href="mailto:awsalgharaibeh@gmail.com"><img src="https://img.shields.io/badge/Email-c0392b?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 <a href="tel:+962795977852"><img src="https://img.shields.io/badge/%2B962_79_597_7852-2e7d5b?style=for-the-badge" alt="%2B962 79 597 7852"></a>
@@ -16,6 +17,10 @@ I'm **Aws**, a fourth-year mechatronics engineering student in Amman. I got into
 What I enjoy most is the whole path from a sketch to a working machine: designing it in CAD, making the parts with 3D printing, CNC, laser or wood, wiring it up, and getting it to move the way it should. Along the way, my teams took **1st place** in the hearing category at a ZINC assistive devices hackathon and **3rd place** in a line follower competition.
 
 I'm heading deeper into **automation, robotics and manufacturing**, and adding AI agents to my toolbox.
+
+- 💼 Currently training in AI engineering at **The Base**
+- 🔎 **Open to internships and jobs** in automation, robotics, CAD/CAM and manufacturing
+- 🈶 Learning **Chinese**
 
 ![Highlights](assets/stats.svg)
 
@@ -127,6 +132,7 @@ I'm heading deeper into **automation, robotics and manufacturing**, and adding A
 <summary><b>💼 Experience</b></summary>
 <br>
 
+- **AI Engineering Trainee**, The Base (since Nov 2026): LLM applications and AI agents
 - **Robotics Technical Trainer**, Eureka Tech Academy and student groups: hands-on workshops in robotics, 3D printing and technology for children and students
 - **3D Printing Workshop Instructor**: designed the training slides and delivered 2 workshops on FDM principles, printer mechanics, slicing settings, bed leveling and troubleshooting
 - **Robotics student**, Eureka Tech Academy (from 2017): where I started, with many beginner projects
