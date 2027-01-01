@@ -18,14 +18,16 @@ More: [Maze solver](https://github.com/awsalgharaibeh/maze-solver-robot) · [ESP
 
 ## 🧰 More from my workshop
 <table>
-<tr><td width="50%" valign="top"><img src="assets/hand.jpg" alt="Robot hand"><br><b>Robot hand</b><br>3D printed, tendon-driven fingers with micro servos</td><td width="50%" valign="top"><img src="assets/rover.jpg" alt="Rocker-bogie rover"><br><b>Rocker-bogie rover</b><br>Six-wheel suspension for uneven ground</td></tr>
-<tr><td width="50%" valign="top"><img src="assets/laser.jpg" alt="Laser cutting"><br><b>Laser cutting</b><br>Cutting parts with interlocking tabs</td><td width="50%" valign="top"><img src="assets/maze-tv.jpg" alt="Maze solver competition"><br><b>Maze solver competition</b><br>Team entry; Al-Mamlaka TV coverage, second edition</td></tr>
+<tr><td width="50%" valign="top"><img src="assets/hand-printed.jpg" alt="Robot hand: my design"><br><b>Robot hand: my design</b><br>I designed and 3D printed it</td><td width="50%" valign="top"><img src="assets/hand.jpg" alt="Robot hand: working"><br><b>Robot hand: working</b><br>Tendon-driven fingers with micro servos</td></tr>
+<tr><td width="50%" valign="top"><img src="assets/rover.jpg" alt="Rocker-bogie rover"><br><b>Rocker-bogie rover</b><br>Six-wheel suspension for uneven ground</td><td width="50%" valign="top"><img src="assets/laser.jpg" alt="Laser cutting"><br><b>Laser cutting</b><br>Cutting parts with interlocking tabs</td></tr>
+<tr><td width="50%" valign="top"><img src="assets/maze-tv.jpg" alt="Maze solver competition"><br><b>Maze solver competition</b><br>Team entry; Al-Mamlaka TV coverage, second edition</td></tr>
 </table>
 
 ## 📐 CAD and 3D printing
 <table>
 <tr><td width="50%" valign="top"><img src="assets/cad-drive.jpg" alt="Drive assembly"><br><b>Drive assembly</b><br>SolidWorks assembly: motors, mounts and wheels</td><td width="50%" valign="top"><img src="assets/cad-robot.jpg" alt="Robot layout"><br><b>Robot layout</b><br>Chassis with motors, driver and ESP32 placed in CAD</td></tr>
 <tr><td width="50%" valign="top"><img src="assets/cad-chassis.jpg" alt="Chassis plate"><br><b>Chassis plate</b><br>Flat part with its mounting holes</td><td width="50%" valign="top"><img src="assets/print-supports.jpg" alt="Printing with tree supports"><br><b>Printing with tree supports</b><br>Supporting overhangs with less material</td></tr>
+<tr><td width="50%" valign="top"><img src="assets/practice-part-1.jpg" alt="SolidWorks practice part"><br><b>SolidWorks practice part</b><br>Modeled while preparing for the CSWA</td><td width="50%" valign="top"><img src="assets/practice-part-2.jpg" alt="SolidWorks practice part"><br><b>SolidWorks practice part</b><br>Extrudes, cuts, patterns and fillets</td></tr>
 </table>
 
 ## 🛠️ Toolbox
