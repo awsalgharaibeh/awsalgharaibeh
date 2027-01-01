@@ -2,9 +2,9 @@
 
 # Hi, I'm Aws Gharaibeh 👋
 
-**Mechatronics Engineering Student (4th year)** · Automation · Robotics · CAD/CAM · Amman, Jordan
+**Mechatronics Engineering Student (4th year)** · Manufacturing · Automation · Robotics · CAD/CAM · Amman, Jordan
 
-I'm interested in automation, robotics and CAD/CAM: designing parts, making them, and getting machines to move. I'm also adding AI agents to that toolbox.
+I'm interested in **manufacturing end to end**: mechanical design, electrical design, fabrication, automation and robotics. I want to take a product from an idea to a working machine, and I'm also adding AI agents to that toolbox.
 
 ## 📂 Featured projects
 | Project | What it is |
