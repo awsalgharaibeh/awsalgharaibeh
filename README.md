@@ -50,4 +50,4 @@ SolidWorks 3D modeling (CSWA) · FDM 3D printing and slicing · PCB design in Al
 - Volunteered an AI and robotics workshop for children aged 10 to 12
 
 ## 📫 Contact
-[LinkedIn](https://www.linkedin.com/in/aws-gharaibeh-ba1755332/)
+[LinkedIn](https://www.linkedin.com/in/aws-gharaibeh-ba1755332/) · [awsalgharaibeh@gmail.com](mailto:awsalgharaibeh@gmail.com)
