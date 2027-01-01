@@ -16,6 +16,12 @@ I'm interested in **manufacturing end to end**: mechanical design, electrical de
 
 More: [Maze solver](https://github.com/awsalgharaibeh/maze-solver-robot) · [ESP32 robot cars](https://github.com/awsalgharaibeh/esp32-robot-cars) · [PCB designs](https://github.com/awsalgharaibeh/altium-pcb-designs)
 
+## 🧰 More from my workshop
+<table>
+<tr><td width="50%" valign="top"><img src="assets/hand.jpg" alt="Robot hand"><br><b>Robot hand</b><br>3D printed, tendon-driven fingers with micro servos</td><td width="50%" valign="top"><img src="assets/rover.jpg" alt="Rocker-bogie rover"><br><b>Rocker-bogie rover</b><br>Six-wheel suspension for uneven ground</td></tr>
+<tr><td width="50%" valign="top"><img src="assets/laser.jpg" alt="Laser cutting"><br><b>Laser cutting</b><br>Cutting parts with interlocking tabs</td><td width="50%" valign="top"><img src="assets/maze-tv.jpg" alt="Maze solver competition"><br><b>Maze solver competition</b><br>Al-Mamlaka TV coverage, second edition</td></tr>
+</table>
+
 ## 🛠️ Toolbox
 ![SOLIDWORKS](https://img.shields.io/badge/SOLIDWORKS-c0392b?style=for-the-badge) ![CNC](https://img.shields.io/badge/CNC-1b4965?style=for-the-badge) ![3D printing](https://img.shields.io/badge/3D_printing-1b4965?style=for-the-badge) ![Carpentry](https://img.shields.io/badge/Carpentry-8d6e63?style=for-the-badge) ![PLC](https://img.shields.io/badge/PLC-2e7d5b?style=for-the-badge) ![BMS](https://img.shields.io/badge/BMS-2e7d5b?style=for-the-badge) ![PID control](https://img.shields.io/badge/PID_control-2e7d5b?style=for-the-badge) ![Altium](https://img.shields.io/badge/Altium-6a4c93?style=for-the-badge) ![Arduino](https://img.shields.io/badge/Arduino-00979d?style=for-the-badge) ![ESP32](https://img.shields.io/badge/ESP32-444444?style=for-the-badge) ![C++](https://img.shields.io/badge/C%2B%2B-00599c?style=for-the-badge) ![Python basic](https://img.shields.io/badge/Python_basic-3776ab?style=for-the-badge)
 
@@ -36,6 +42,7 @@ More: [Maze solver](https://github.com/awsalgharaibeh/maze-solver-robot) · [ESP
 <br>
 
 - **CNC machines**: hands-on work
+- **Laser cutting**: cutting flat parts for builds
 - **3D printing (FDM)**: printing, slicing, troubleshooting and teaching courses on it
 - **Ender 2 Pro**: converted from indirect (Bowden) to **direct drive** to print **TPU** with fewer filament snags
 - **Ender 3 V2**: added an **auto bed leveling** sensor
@@ -51,6 +58,7 @@ More: [Maze solver](https://github.com/awsalgharaibeh/maze-solver-robot) · [ESP
 
 - 🥇 **Sentry**, assistive device: 1st place, hearing category, ZINC hackathon
 - 🥉 **Line follower**: 3rd place, ELCOMHU competition
+- 🗺️ **Practice track**: designed a line follower track for our team to train on
 - 🚒 **Firefighter competition**: entered with a team, using a robotic arm I 3D printed
 - 🤖 **HTU SUMO 2026**: reached the round of 128
 - 📐 **CSWA**, Certified SOLIDWORKS Associate
