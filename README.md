@@ -9,11 +9,13 @@
 <a href="tel:+962795977852"><img src="https://img.shields.io/badge/%2B962_79_597_7852-2e7d5b?style=for-the-badge" alt="%2B962 79 597 7852"></a>
 </p>
 
-### Hi, I'm Aws 👋
+### I like building things that move. 🤖
 
-I'm a fourth-year **mechatronics** student who likes taking a product from an idea to a working machine. I've been doing **robotics since 2017**: I started as a student at Eureka Tech Academy and later came back to teach there.
+I'm **Aws**, a fourth-year mechatronics engineering student in Amman. I got into robotics in **2017** as a student at Eureka Tech Academy, and later went back to teach there.
 
-My interest is **manufacturing end to end**: mechanical and electrical design, fabrication, automation and robotics. I'm adding AI agents to that toolbox.
+What I enjoy most is the whole path from a sketch to a working machine: designing it in CAD, making the parts with 3D printing, CNC, laser or wood, wiring it up, and getting it to move the way it should. Along the way, my teams took **1st place** in the hearing category at a ZINC assistive devices hackathon and **3rd place** in a line follower competition.
+
+I'm heading deeper into **automation, robotics and manufacturing**, and adding AI agents to my toolbox.
 
 ![Highlights](assets/stats.svg)
 
