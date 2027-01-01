@@ -1,8 +1,20 @@
+![Aws Gharaibeh, Mechatronics Engineer](assets/banner.svg)
+
 # Hi, I'm Aws Gharaibeh 👋
 
 **Mechatronics Engineer** · Embedded Systems · Robotics · Automation · Amman, Jordan
 
 I build robots and embedded devices, and I'm now adding AI agents to that toolbox.
+
+## 📂 Featured projects
+| Project | What it is |
+|---|---|
+| [Sentry](https://github.com/awsalgharaibeh/sentry-assistive-device) | 🥇 Assistive wrist device, 1st place hearing category (ZINC hackathon) |
+| [Line follower](https://github.com/awsalgharaibeh/line-follower-robot) | 🥉 ESP32 and PID, 3rd place ELCOMHU |
+| [Maze solver](https://github.com/awsalgharaibeh/maze-solver-robot) | Right-hand rule maze robot |
+| [ESP32 robot cars](https://github.com/awsalgharaibeh/esp32-robot-cars) | Blynk and ESP-NOW remote control |
+| [PCB designs](https://github.com/awsalgharaibeh/altium-pcb-designs) | Altium: Arduino Mega shield and IR sensor board |
+| [Albayraq agent](https://github.com/awsalgharaibeh/albayraq-agent) | AI agent that quotes robotics builds (team project) |
 
 ## 🏆 Highlights
 - 🥇 **Sentry**, assistive device: 1st place, hearing category, ZINC hackathon
