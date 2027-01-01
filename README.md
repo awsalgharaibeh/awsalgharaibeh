@@ -2,6 +2,8 @@
 
 ![Highlights](assets/stats.svg)
 
+I've been doing **robotics since 2017**: I started as a student at Eureka Tech Academy, built many small projects along the way, and later came back to teach there.
+
 I'm interested in **manufacturing end to end**: mechanical design, electrical design, fabrication, automation and robotics. I want to take a product from an idea to a working machine, and I'm also adding AI agents to that toolbox.
 
 **[LinkedIn](https://www.linkedin.com/in/aws-gharaibeh-ba1755332/)** · **[Email](mailto:awsalgharaibeh@gmail.com)** · **[+962 79 597 7852](tel:+962795977852)**
@@ -9,7 +11,7 @@ I'm interested in **manufacturing end to end**: mechanical design, electrical de
 ## 🔧 Things I've built and done
 <table>
 <tr><td width="33%" valign="top"><a href="https://github.com/awsalgharaibeh/sentry-assistive-device"><img src="assets/sentry.jpg" alt="Sentry"></a><br><b><a href="https://github.com/awsalgharaibeh/sentry-assistive-device">Sentry</a></b><br>🥇 Assistive wrist device</td><td width="33%" valign="top"><a href="https://github.com/awsalgharaibeh/line-follower-robot"><img src="assets/linefollower.jpg" alt="Line follower"></a><br><b><a href="https://github.com/awsalgharaibeh/line-follower-robot">Line follower</a></b><br>🥉 ESP32 and PID</td><td width="33%" valign="top"><a href="https://github.com/awsalgharaibeh/albayraq-agent"><img src="assets/albayraq.jpg" alt="Albayraq agent"></a><br><b><a href="https://github.com/awsalgharaibeh/albayraq-agent">Albayraq agent</a></b><br>AI quotes for robot builds (team)</td></tr>
-<tr><td width="33%" valign="top"><img src="assets/workshop.jpg" alt="3D printing workshops"><br><b>3D printing workshops</b><br>Designed the slides and taught them</td><td width="33%" valign="top"><img src="assets/printer.jpg" alt="Printer upgrades"><br><b>Printer upgrades</b><br>Direct drive, auto leveling, firmware</td><td width="33%" valign="top"><a href="https://github.com/awsalgharaibeh/line-follower-robot"><img src="assets/robots.jpg" alt="Competition robots"></a><br><b><a href="https://github.com/awsalgharaibeh/line-follower-robot">Competition robots</a></b><br>Line following</td></tr>
+<tr><td width="33%" valign="top"><img src="assets/workshop.jpg" alt="3D printing workshops"><br><b>3D printing workshops</b><br>Designed the slides and taught them</td><td width="33%" valign="top"><a href="https://github.com/awsalgharaibeh/3d-printer-upgrades"><img src="assets/printer.jpg" alt="Printer upgrades"></a><br><b><a href="https://github.com/awsalgharaibeh/3d-printer-upgrades">Printer upgrades</a></b><br>Direct drive, auto leveling, firmware</td><td width="33%" valign="top"><a href="https://github.com/awsalgharaibeh/line-follower-robot"><img src="assets/robots.jpg" alt="Competition robots"></a><br><b><a href="https://github.com/awsalgharaibeh/line-follower-robot">Competition robots</a></b><br>Line following</td></tr>
 </table>
 
 More: [Maze solver](https://github.com/awsalgharaibeh/maze-solver-robot) · [ESP32 robot cars](https://github.com/awsalgharaibeh/esp32-robot-cars) · [PCB designs](https://github.com/awsalgharaibeh/altium-pcb-designs)
@@ -24,6 +26,7 @@ More: [Maze solver](https://github.com/awsalgharaibeh/maze-solver-robot) · [ESP
 
 - **Robotics Technical Trainer**, Eureka Tech Academy and student groups: hands-on workshops in robotics, 3D printing and technology for children and students
 - **3D Printing Workshop Instructor**: designed the training slides and delivered 2 workshops on FDM principles, printer mechanics, slicing settings, bed leveling and troubleshooting
+- **Robotics student**, Eureka Tech Academy (from 2017): where I started, with many beginner projects
 - **Treasurer**, IEEE RAS BAU Student Chapter: budget planning and component sourcing for competition teams
 
 </details>
