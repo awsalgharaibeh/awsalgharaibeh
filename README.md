@@ -97,7 +97,7 @@ My interest is **manufacturing end to end**: mechanical and electrical design, f
 <p><code>FDM</code> <code>Firmware</code> <code>TPU</code></p>
 </td>
 <td width="50%" valign="top">
-<img src="assets/workshop.jpg" alt="3D printing workshops">
+<img src="assets/card-workshop.jpg" alt="3D printing workshops">
 <h3>🎤 3D printing workshops</h3>
 <p>I designed the slides and delivered 2 workshops on FDM printing, slicing, leveling and troubleshooting.</p>
 <p><code>Teaching</code> <code>3D printing</code></p>
