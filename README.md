@@ -1,9 +1,9 @@
-![Aws Gharaibeh, Mechatronics Engineering Student](assets/banner-animated.svg)
+![Aws Gharaibeh, Mechatronics Engineering Student](assets/banner-v3.svg)
 
 <p align="center">
-<a href="#projects"><img src="https://img.shields.io/badge/Projects-1b4965?style=for-the-badge" alt="Projects"></a>
-<a href="#journey"><img src="https://img.shields.io/badge/Journey-1b4965?style=for-the-badge" alt="Journey"></a>
-<a href="#cad"><img src="https://img.shields.io/badge/CAD-1b4965?style=for-the-badge" alt="CAD"></a>
+<a href="#projects"><img src="https://img.shields.io/badge/Projects-db2777?style=for-the-badge" alt="Projects"></a>
+<a href="#journey"><img src="https://img.shields.io/badge/Journey-7c3aed?style=for-the-badge" alt="Journey"></a>
+<a href="#cad"><img src="https://img.shields.io/badge/CAD-0891b2?style=for-the-badge" alt="CAD"></a>
 <a href="assets/Aws-Gharaibeh-CV.pdf"><img src="https://img.shields.io/badge/Download_CV-d68910?style=for-the-badge" alt="Download CV"></a>
 <a href="https://www.linkedin.com/in/aws-gharaibeh-ba1755332/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" alt="LinkedIn"></a>
 <a href="mailto:awsalgharaibeh@gmail.com"><img src="https://img.shields.io/badge/Email-c0392b?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
@@ -22,17 +22,17 @@ I'm heading deeper into **automation, robotics and manufacturing**, and adding A
 - 🔎 **Open to internships and jobs** in automation, robotics, CAD/CAM and manufacturing
 - 🈶 Learning **Chinese** (beginner)
 
-![Highlights](assets/stats.svg)
+![Highlights](assets/stats-v2.svg)
 
 <a id="how"></a>
-<img src="assets/h-how.svg" alt="How I build" width="100%">
+<img src="assets/h2-how.svg" alt="How I build" width="100%">
 
-![Idea, CAD, make, assemble, electronics, control](assets/pipeline.svg)
+![Idea, CAD, make, assemble, electronics, control](assets/pipeline-v2.svg)
 
-![Skills: design, fabricate, control, software](assets/skills.svg)
+![Skills: design, fabricate, control, software](assets/skills-v2.svg)
 
 <a id="projects"></a>
-<img src="assets/h-projects.svg" alt="Robot and hardware projects" width="100%">
+<img src="assets/h2-projects.svg" alt="Robot and hardware projects" width="100%">
 
 <table>
 <tr>
@@ -79,7 +79,7 @@ I'm heading deeper into **automation, robotics and manufacturing**, and adding A
 </tr>
 </table>
 
-<img src="assets/h-software.svg" alt="AI, PCB and more" width="100%">
+<img src="assets/h2-software.svg" alt="AI, PCB and more" width="100%">
 
 <table>
 <tr>
@@ -113,12 +113,12 @@ I'm heading deeper into **automation, robotics and manufacturing**, and adding A
 </table>
 
 <a id="journey"></a>
-<img src="assets/h-journey.svg" alt="The journey" width="100%">
+<img src="assets/h2-journey.svg" alt="The journey" width="100%">
 
-![Journey from 2017 to the CSWA](assets/journey.svg)
+![Journey from 2017 to the CSWA](assets/journey-v2.svg)
 
 <a id="cad"></a>
-<img src="assets/h-cad.svg" alt="CAD and 3D printing" width="100%">
+<img src="assets/h2-cad.svg" alt="CAD and 3D printing" width="100%">
 
 <table>
 <tr><td width="50%" valign="top"><img src="assets/cad-drive.jpg" alt="Drive assembly"><br><b>Drive assembly</b><br>SolidWorks assembly: motors, mounts and wheels</td><td width="50%" valign="top"><img src="assets/cad-robot.jpg" alt="Robot layout"><br><b>Robot layout</b><br>Chassis with motors, driver and ESP32 placed in CAD</td></tr>
@@ -126,7 +126,7 @@ I'm heading deeper into **automation, robotics and manufacturing**, and adding A
 <tr><td width="50%" valign="top"><img src="assets/practice-part-1.jpg" alt="SolidWorks practice part"><br><b>SolidWorks practice part</b><br>Modeled while preparing for the CSWA</td><td width="50%" valign="top"><img src="assets/practice-part-2.jpg" alt="SolidWorks practice part"><br><b>SolidWorks practice part</b><br>Extrudes, cuts, patterns and fillets</td></tr>
 </table>
 
-<img src="assets/h-more.svg" alt="Experience, education, community" width="100%">
+<img src="assets/h2-more.svg" alt="Experience, education, community" width="100%">
 
 <details>
 <summary><b>💼 Experience</b></summary>
