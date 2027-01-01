@@ -11,7 +11,7 @@ I'm interested in **manufacturing end to end**: mechanical design, electrical de
 ## 🔧 Things I've built and done
 <table>
 <tr><td width="33%" valign="top"><a href="https://github.com/awsalgharaibeh/sentry-assistive-device"><img src="assets/sentry.jpg" alt="Sentry"></a><br><b><a href="https://github.com/awsalgharaibeh/sentry-assistive-device">Sentry</a></b><br>🥇 Assistive wrist device</td><td width="33%" valign="top"><a href="https://github.com/awsalgharaibeh/line-follower-robot"><img src="assets/linefollower.jpg" alt="Line follower"></a><br><b><a href="https://github.com/awsalgharaibeh/line-follower-robot">Line follower</a></b><br>🥉 ESP32 and PID</td><td width="33%" valign="top"><a href="https://github.com/awsalgharaibeh/albayraq-agent"><img src="assets/albayraq.jpg" alt="Albayraq agent"></a><br><b><a href="https://github.com/awsalgharaibeh/albayraq-agent">Albayraq agent</a></b><br>AI quotes for robot builds (team)</td></tr>
-<tr><td width="33%" valign="top"><img src="assets/workshop.jpg" alt="3D printing workshops"><br><b>3D printing workshops</b><br>Designed the slides and taught them</td><td width="33%" valign="top"><a href="https://github.com/awsalgharaibeh/3d-printer-upgrades"><img src="assets/printer.jpg" alt="Printer upgrades"></a><br><b><a href="https://github.com/awsalgharaibeh/3d-printer-upgrades">Printer upgrades</a></b><br>Direct drive, auto leveling, firmware</td><td width="33%" valign="top"><a href="https://github.com/awsalgharaibeh/line-follower-robot"><img src="assets/robots.jpg" alt="Competition robots"></a><br><b><a href="https://github.com/awsalgharaibeh/line-follower-robot">Competition robots</a></b><br>Line following</td></tr>
+<tr><td width="33%" valign="top"><img src="assets/workshop.jpg" alt="3D printing workshops"><br><b>3D printing workshops</b><br>Designed the slides and taught them</td><td width="33%" valign="top"><a href="https://github.com/awsalgharaibeh/3d-printer-upgrades"><img src="assets/printer.jpg" alt="Printer upgrades"></a><br><b><a href="https://github.com/awsalgharaibeh/3d-printer-upgrades">Printer upgrades</a></b><br>Ender 2 Pro direct drive, Ender 3 V2 auto leveling</td><td width="33%" valign="top"><img src="assets/arm.jpg" alt="3D printed robotic arm"><br><b>Robotic arm</b><br>I 3D printed it; firefighter competition (team)</td></tr>
 </table>
 
 More: [Maze solver](https://github.com/awsalgharaibeh/maze-solver-robot) · [ESP32 robot cars](https://github.com/awsalgharaibeh/esp32-robot-cars) · [PCB designs](https://github.com/awsalgharaibeh/altium-pcb-designs)
@@ -37,7 +37,9 @@ More: [Maze solver](https://github.com/awsalgharaibeh/maze-solver-robot) · [ESP
 
 - **CNC machines**: hands-on work
 - **3D printing (FDM)**: printing, slicing, troubleshooting and teaching courses on it
-- **Ender 2 Pro upgrades**: converted it from indirect (Bowden) to **direct drive** to print **TPU** with fewer filament snags, added the original Creality **auto bed leveling** sensor and modified the **firmware**
+- **Ender 2 Pro**: converted from indirect (Bowden) to **direct drive** to print **TPU** with fewer filament snags
+- **Ender 3 V2**: added an **auto bed leveling** sensor
+- **Printer firmware**: modified as part of these upgrades
 - **CAD**: SolidWorks 3D modeling (CSWA) and PCB design in Altium
 - **Carpentry**: woodworking experience, comfortable working with different materials
 
@@ -49,6 +51,7 @@ More: [Maze solver](https://github.com/awsalgharaibeh/maze-solver-robot) · [ESP
 
 - 🥇 **Sentry**, assistive device: 1st place, hearing category, ZINC hackathon
 - 🥉 **Line follower**: 3rd place, ELCOMHU competition
+- 🚒 **Firefighter competition**: entered with a team, using a robotic arm I 3D printed
 - 🤖 **HTU SUMO 2026**: reached the round of 128
 - 📐 **CSWA**, Certified SOLIDWORKS Associate
 - **AI agent for robot and electronics builds** (team): suggests code, parts, wiring and a 3D design
