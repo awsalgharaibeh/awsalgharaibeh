@@ -38,8 +38,8 @@ My interest is **manufacturing end to end**: mechanical and electrical design, f
 <td width="50%" valign="top">
 <a href="https://github.com/awsalgharaibeh/firefighter-robot"><img src="assets/card-fire.jpg" alt="🚒 Firefighter competition robot"></a>
 <h3><a href="https://github.com/awsalgharaibeh/firefighter-robot">🚒 Firefighter competition robot</a></h3>
-<p>Six-wheel rocker-bogie rover carrying a robot arm that I 3D printed. Team project.</p>
-<p><code>Rocker-bogie</code> <code>Robot arm</code> <code>Competition</code></p>
+<p>Six-wheel rocker-bogie rover carrying a robot arm that I 3D printed, driven with a PS4 controller. Team project.</p>
+<p><code>Rocker-bogie</code> <code>Robot arm</code> <code>PS4 Bluetooth</code> <code>Competition</code></p>
 </td>
 </tr>
 <tr>
