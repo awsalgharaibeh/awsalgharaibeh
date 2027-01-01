@@ -1,4 +1,4 @@
-![Aws Gharaibeh, Mechatronics Engineering Student](assets/banner.svg)
+![Aws Gharaibeh, Mechatronics Engineering Student](assets/banner-animated.svg)
 
 ![Highlights](assets/stats.svg)
 
