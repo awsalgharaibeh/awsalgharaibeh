@@ -10,7 +10,7 @@ I'm interested in **manufacturing end to end**: mechanical design, electrical de
 
 ## 🔧 Things I've built and done
 <table>
-<tr><td width="33%" valign="top"><a href="https://github.com/awsalgharaibeh/sentry-assistive-device"><img src="assets/sentry.jpg" alt="Sentry"></a><br><b><a href="https://github.com/awsalgharaibeh/sentry-assistive-device">Sentry</a></b><br>🥇 Assistive wrist device</td><td width="33%" valign="top"><a href="https://github.com/awsalgharaibeh/line-follower-robot"><img src="assets/linefollower.jpg" alt="Line follower"></a><br><b><a href="https://github.com/awsalgharaibeh/line-follower-robot">Line follower</a></b><br>🥉 ESP32 and PID</td><td width="33%" valign="top"><a href="https://github.com/awsalgharaibeh/albayraq-agent"><img src="assets/albayraq.jpg" alt="Albayraq agent"></a><br><b><a href="https://github.com/awsalgharaibeh/albayraq-agent">Albayraq agent</a></b><br>AI quotes for robot builds (team)</td></tr>
+<tr><td width="33%" valign="top"><a href="https://github.com/awsalgharaibeh/sentry-assistive-device"><img src="assets/sentry.jpg" alt="Sentry"></a><br><b><a href="https://github.com/awsalgharaibeh/sentry-assistive-device">Sentry</a></b><br>🥇 Assistive wrist device (team)</td><td width="33%" valign="top"><a href="https://github.com/awsalgharaibeh/line-follower-robot"><img src="assets/linefollower.jpg" alt="Line follower"></a><br><b><a href="https://github.com/awsalgharaibeh/line-follower-robot">Line follower</a></b><br>🥉 ESP32 and PID (team)</td><td width="33%" valign="top"><a href="https://github.com/awsalgharaibeh/albayraq-agent"><img src="assets/albayraq.jpg" alt="Albayraq agent"></a><br><b><a href="https://github.com/awsalgharaibeh/albayraq-agent">Albayraq agent</a></b><br>AI quotes for robot builds (team)</td></tr>
 <tr><td width="33%" valign="top"><img src="assets/workshop.jpg" alt="3D printing workshops"><br><b>3D printing workshops</b><br>Designed the slides and taught them</td><td width="33%" valign="top"><a href="https://github.com/awsalgharaibeh/3d-printer-upgrades"><img src="assets/printer.jpg" alt="Printer upgrades"></a><br><b><a href="https://github.com/awsalgharaibeh/3d-printer-upgrades">Printer upgrades</a></b><br>Ender 2 Pro direct drive, Ender 3 V2 auto leveling</td><td width="33%" valign="top"><img src="assets/arm.jpg" alt="3D printed robotic arm"><br><b>Robotic arm</b><br>I 3D printed it; firefighter competition (team)</td></tr>
 </table>
 
@@ -19,7 +19,13 @@ More: [Maze solver](https://github.com/awsalgharaibeh/maze-solver-robot) · [ESP
 ## 🧰 More from my workshop
 <table>
 <tr><td width="50%" valign="top"><img src="assets/hand.jpg" alt="Robot hand"><br><b>Robot hand</b><br>3D printed, tendon-driven fingers with micro servos</td><td width="50%" valign="top"><img src="assets/rover.jpg" alt="Rocker-bogie rover"><br><b>Rocker-bogie rover</b><br>Six-wheel suspension for uneven ground</td></tr>
-<tr><td width="50%" valign="top"><img src="assets/laser.jpg" alt="Laser cutting"><br><b>Laser cutting</b><br>Cutting parts with interlocking tabs</td><td width="50%" valign="top"><img src="assets/maze-tv.jpg" alt="Maze solver competition"><br><b>Maze solver competition</b><br>Al-Mamlaka TV coverage, second edition</td></tr>
+<tr><td width="50%" valign="top"><img src="assets/laser.jpg" alt="Laser cutting"><br><b>Laser cutting</b><br>Cutting parts with interlocking tabs</td><td width="50%" valign="top"><img src="assets/maze-tv.jpg" alt="Maze solver competition"><br><b>Maze solver competition</b><br>Team entry; Al-Mamlaka TV coverage, second edition</td></tr>
+</table>
+
+## 📐 CAD and 3D printing
+<table>
+<tr><td width="50%" valign="top"><img src="assets/cad-drive.jpg" alt="Drive assembly"><br><b>Drive assembly</b><br>SolidWorks assembly: motors, mounts and wheels</td><td width="50%" valign="top"><img src="assets/cad-robot.jpg" alt="Robot layout"><br><b>Robot layout</b><br>Chassis with motors, driver and ESP32 placed in CAD</td></tr>
+<tr><td width="50%" valign="top"><img src="assets/cad-chassis.jpg" alt="Chassis plate"><br><b>Chassis plate</b><br>Flat part with its mounting holes</td><td width="50%" valign="top"><img src="assets/print-supports.jpg" alt="Printing with tree supports"><br><b>Printing with tree supports</b><br>Supporting overhangs with less material</td></tr>
 </table>
 
 ## 🛠️ Toolbox
@@ -55,6 +61,8 @@ More: [Maze solver](https://github.com/awsalgharaibeh/maze-solver-robot) · [ESP
 <details>
 <summary><b>🏆 Highlights and more projects</b></summary>
 <br>
+
+All competitions below were **team entries**.
 
 - 🥇 **Sentry**, assistive device: 1st place, hearing category, ZINC hackathon
 - 🥉 **Line follower**: 3rd place, ELCOMHU competition
